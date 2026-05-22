@@ -1,0 +1,292 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body{
+  background-color: black;
+  color: white;
+}
+
+/* ================= NAVBAR ================= */
+
+.Nav{
+  width: 100%;
+  background-color: black;
+  border-bottom: 1px solid #222;
+}
+
+.Nav header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 60px;
+}
+
+.Nav h1{
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.Nav ul{
+  display: flex;
+  list-style: none;
+  gap: 35px;
+}
+
+.Nav ul li{
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Nav ul li:hover{
+  color: cyan;
+}
+
+
+.header{
+  width: 100%;
+  min-height: 90vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 80px;
+  padding: 0 60px;
+}
+
+.content{
+  line-height: 60px;
+}
+
+.content h1{
+  font-size: 65px;
+}
+
+.content h3{
+  font-size: 32px;
+  color: gray;
+}
+
+.content b{
+  color: cyan;
+}
+
+.content p{
+  max-width: 500px;
+  line-height: 30px;
+  color: #aaa;
+  font-size: 18px;
+}
+
+.content button{
+  margin-top: 20px;
+  padding: 14px 28px;
+
+  border: none;
+  border-radius: 10px;
+
+  background-color: cyan;
+  color: black;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+
+.header img{
+  width: 380px;
+  max-width: 100%;
+  height: auto;
+
+  border-radius: 20px;
+}
+a{
+  text-decoration: none;
+  color: white;
+}
+a{
+  text-decoration: none;
+  color: white;
+}
+
+.content .btn{
+  display: inline-block;
+
+  padding: 12px 28px;
+
+  background: transparent;
+  border: 2px solid cyan;
+
+  border-radius: 50px;
+
+  margin-left: 60px;
+  font-size: 18px;
+  font-weight: bold;
+  
+  transition: 0.3s;
+}
+
+.btn:hover{
+  background-color: cyan;
+  color: black;
+
+  transform: scale(1.05);
+}
+
+.skills{
+  width: 100%;
+  min-height: 70vh;
+
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.skills h1{
+  font-size: 50px;
+  margin-bottom: 50px;
+}
+
+.skills-container{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.skill{
+  width: 220px;
+  height: 150px;
+
+  background-image: linear-gradient(#1b1b1b, black);
+
+  border-radius: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border: 1px solid #222;
+
+  transition: 0.3s;
+
+  box-shadow: 0 0 20px rgba(0,255,255,0.1);
+}
+
+.skill:hover{
+  transform: translateY(-10px);
+  border-color: cyan;
+}
+
+.skill h2{
+  color: cyan;
+  font-size: 28px;
+}
+
+
+.projects-container{
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 30px;
+
+  padding: 60px;
+}
+
+.project{
+  width: 320px;
+
+  background-image: linear-gradient(#1b1b1b, black);
+
+  border: 1px solid #222;
+  border-radius: 20px;
+
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+
+  transition: 0.3s;
+
+  box-shadow: 0 0 20px rgba(0,255,255,0.1);
+}
+
+.project:hover{
+  transform: translateY(-10px);
+  border-color: cyan;
+}
+
+.project a{
+  font-size: 28px;
+  font-weight: bold;
+
+  color: cyan;
+
+  text-decoration: none;
+}
+
+.project b{
+  color: #aaa;
+
+  line-height: 28px;
+
+  font-size: 17px;
+}
+@media (max-width: 900px){
+
+  .Nav header{
+    padding: 20px;
+  }
+
+  .Nav ul{
+    gap: 15px;
+  }
+
+  .Nav h1{
+    font-size: 22px;
+  }
+
+  .Nav ul li{
+    font-size: 16px;
+  }
+
+  .header{
+    flex-direction: column-reverse;
+    text-align: center;
+
+    gap: 40px;
+    padding: 40px 20px;
+  }
+
+  .content h1{
+    font-size: 45px;
+  }
+
+  .content h3{
+    font-size: 24px;
+  }
+
+  .content p{
+    max-width: 100%;
+  }
+
+  .header img{
+    width: 280px;
+  }
+}
+
+
